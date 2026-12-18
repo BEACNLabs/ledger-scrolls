@@ -129,7 +129,6 @@ def nav_html(P, page_id):
     <a href="{P}media.html" data-nav="media" {('aria-current="page"' if page_id == 'media' else '')}>Guide</a>
   </nav>
 </header>
-<div class="ls-archived" role="note" style="background:#2a1d05;color:#ffd58a;border-bottom:1px solid #6b4a0e;padding:9px 16px;font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center"><strong>Archived &middot; September 2026.</strong> Development has paused. You can also read scrolls <a href="https://github.com/BEACNLabs/ledger-scrolls#read-the-scrolls-today" style="color:#ffe7b3">from a terminal through public Koios</a> or <a href="https://beacnlabs.github.io/ABCDE/pool/#library" style="color:#ffe7b3">in the BEACN archive</a>.</div>
 """ + NAV_END
 
 
