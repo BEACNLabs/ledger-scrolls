@@ -6,8 +6,9 @@
 
 ## Read the scrolls today
 
-BEACN's hosted Koios mirror is gone, so the website can no longer reach the chain by itself. Reading still
-works from any terminal through the free public Koios API: no key, no account, nothing of BEACN's.
+The [website](https://beacnlabs.github.io/ledger-scrolls/) reads from Cardano through the default Koios CORS
+mirror (`koios.beacn.workers.dev`). You can also read any scroll directly from a terminal through the free
+public Koios API: no key, no account, nothing of BEACN's.
 
 ```sh
 # 1. Get the lookup tool and the reader (about 1 MB; skips the films)
@@ -28,11 +29,14 @@ python3 archive/lookup.py get bible
 Every rebuilt scroll is checked against the SHA-256 recorded on chain. [`archive/README.md`](archive/README.md)
 explains the tool.
 
-**In a browser:** the [Library](https://beacnlabs.github.io/ledger-scrolls/) still reads scrolls if you give it
-a Koios mirror of your own. Deploy [`tools/cors-mirror/worker.js`](tools/cors-mirror/) on a free Cloudflare
-account (about two minutes, no domain needed), then paste its URL under *Your trust anchors → Data source*.
-Ledger Chess, Mint a Scroll, Ledger Book and the Neon Door are wired to BEACN's retired mirror and no longer
-reach the chain.
+**In a browser with your own mirror:** if the default mirror is ever unavailable, the
+[Library](https://beacnlabs.github.io/ledger-scrolls/) falls back to its bundled 22-scroll index (pointers and
+CLI commands). To restore live browser reads without relying on BEACN, deploy
+[`tools/cors-mirror/worker.js`](tools/cors-mirror/) on a free Cloudflare account (about two minutes, no domain
+needed), then paste its HTTPS URL under
+[*Your trust anchors → Data source*](https://beacnlabs.github.io/ledger-scrolls/index.html#anchors). That
+setting is shared across the Library, Preserve a file, Ledger Book, BEACN Leaks, and Ledger Chess (the
+byte-frozen Neon Door page remains pinned to the default mirror).
 
 **Everything preserved:** every scroll, readable in one click with an in-browser hash check, plus all of BEACN's
 on-chain art, its films and the rest of its code, lives in the
