@@ -11,7 +11,7 @@
    second worker (chess used to ship its own) does not coexist with this one —
    it replaces it, and every page inherits whatever caching policy that other
    worker happened to have. Every page registers this file. */
-const CACHE = "ls-shell-v7-20261218";
+const CACHE = "ls-shell-v8-20261218";
 const SHELL = [
   "./",
   "./index.html",

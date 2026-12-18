@@ -299,7 +299,7 @@ button:disabled{background:#22304f;color:#7285ad;cursor:wait;box-shadow:none;tra
 
 /* stage — rendered, verified content */
 .stage{display:none;background:var(--surface);border:1px solid var(--line-2);border-radius:16px;overflow:hidden;margin:0 0 16px;box-shadow:var(--sh-lg)}
-.stage iframe{width:100%;height:80vh;border:0;display:block;background:#fff}
+.stage iframe{width:100%;height:80vh;border:0;display:block;background:#fff;color-scheme:light}
 .stage img{max-width:100%;display:block;margin:0 auto}
 .stage video,.stage audio{width:100%;display:block;background:#000}
 .stage pre{color:var(--ink);padding:clamp(18px,4vw,34px);white-space:pre-wrap;font:14.5px/1.7 var(--mono);max-height:80vh;overflow:auto}
@@ -1735,12 +1735,22 @@ body[data-page="index"] .stage pre.is-code {
   font: 13.5px/1.65 var(--font-mono);
   max-width: none;
 }
+/* Keep iframe color-scheme matched to its backdrop so adaptive scrolls
+   (e.g. `color-scheme: light dark` without an explicit background, like the
+   World English Bible) never render transparent dark-mode light text over #fff. */
 body[data-page="index"] .stage iframe {
+  color-scheme: light;
   background: #fff;
   width: 100%;
   height: 76vh;
   min-height: 440px;
   border: 0;
+}
+@supports (color-scheme: dark) {
+  body[data-page="index"] .stage iframe {
+    color-scheme: dark;
+    background: var(--surface);
+  }
 }
 body[data-page="index"] .stage.is-tall iframe { height: 88vh; }
 body[data-page="index"] .receipt {
