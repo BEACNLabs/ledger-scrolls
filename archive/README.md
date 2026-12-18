@@ -20,4 +20,4 @@ Rebuilding scrolls also uses the open `lsview` reader in [`koios-viewer/`](../ko
   other Koios-compatible endpoint.
 
 Everything here is also readable in a browser, with an in-browser hash check, in the
-[BEACN legacy archive](https://beacnpool.github.io/ABCDE/pool/#library).
+[BEACN legacy archive](https://beacnlabs.github.io/ABCDE/pool/#library).
