@@ -268,9 +268,54 @@ body[data-page="build-reader"] .note.ok { background: var(--ok-soft); border-lef
 body[data-page="build-reader"] .card p { color: var(--ink-2); margin-top: 8px; }
 body[data-page="build-reader"] pre { margin-top: 10px; }
 
+/* Inline product demo */
+body[data-page="media"] #demo { scroll-margin-top: 72px; }
+.demo-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+  gap: 22px 26px;
+  align-items: center;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--sh-sm);
+}
+.demo-feature-media {
+  min-width: 0;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #000;
+}
+.demo-feature-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.demo-feature-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+body[data-page="media"] .demo-feature-copy h2 { margin-top: -2px; margin-bottom: 0; }
+.demo-feature-lede { font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+.demo-chapters { display: grid; font-size: 14px; }
+.demo-chapters a { display: flex; gap: 12px; padding: 6px 0; line-height: 1.4; color: var(--ink-2); }
+.demo-chapters b { font: 600 13px/1.5 var(--mono); color: var(--accent-ink); }
+.demo-transcript { font-size: 14px; line-height: 1.55; }
+.demo-transcript summary { cursor: pointer; font-weight: 600; }
+.demo-transcript p { margin-top: 10px; }
+.demo-feature-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.demo-feature-acts .ls-action { min-height: 36px; padding: 0 14px; font-size: 13px; }
+.demo-disclosure { font-size: 12px; color: var(--muted); line-height: 1.4; }
+
 @media (max-width: 820px) {
-  .product-comparison, .mediagrid, .resilience-grid { grid-template-columns: minmax(0, 1fr); }
+  .product-comparison, .mediagrid, .resilience-grid, .demo-feature { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 720px) {
-  .costcard, body[data-page="build-reader"] .card { padding: 18px 16px; }
+  .costcard, .demo-feature, body[data-page="build-reader"] .card { padding: 18px 16px; }
 }

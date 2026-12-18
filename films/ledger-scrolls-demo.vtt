@@ -1,0 +1,88 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.150
+Ledger Scrolls stores finished files
+directly inside Cardano.
+
+2
+00:00:06.000 --> 00:00:10.250
+Small files lock in one
+unspendable output.
+
+3
+00:00:10.500 --> 00:00:13.800
+Larger files split across
+metadata pages,
+
+4
+00:00:13.900 --> 00:00:16.100
+sealed by a single manifest.
+
+5
+00:00:16.800 --> 00:00:21.950
+Open any scroll, and your browser
+fetches the raw bytes, rebuilds them,
+
+6
+00:00:22.100 --> 00:00:24.900
+and checks the SHA-256 fingerprint.
+
+7
+00:00:26.000 --> 00:00:29.900
+Read in dark, light, or sepia.
+
+8
+00:00:30.250 --> 00:00:34.300
+Verified scrolls cache locally
+for instant reopening —
+
+9
+00:00:34.500 --> 00:00:39.200
+and you can bring your own Koios mirror
+or Blockfrost key anytime.
+
+10
+00:00:39.900 --> 00:00:42.350
+You pay once, never monthly.
+
+11
+00:00:42.650 --> 00:00:45.850
+A 10 KB document is about 2 ADA.
+
+12
+00:00:46.100 --> 00:00:48.300
+A photo, around 25.
+
+13
+00:00:48.700 --> 00:00:51.900
+Even the entire Bible, 313.
+
+14
+00:00:52.600 --> 00:00:55.700
+Drop a file or write right
+in your browser.
+
+15
+00:00:56.050 --> 00:00:59.200
+Need an ongoing record?
+Pair it with Ledger Book —
+
+16
+00:00:59.500 --> 00:01:03.250
+plus BEACN Leaks, Vault Tool,
+and Ledger Chess.
+
+17
+00:01:04.000 --> 00:01:07.150
+Even the reader itself
+is minted on chain.
+
+18
+00:01:07.450 --> 00:01:10.000
+Free to read, no wallet needed.
+
+19
+00:01:10.400 --> 00:01:13.350
+Ledger Scrolls —
+preserve the original.

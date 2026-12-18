@@ -11,7 +11,7 @@
    second worker (chess used to ship its own) does not coexist with this one —
    it replaces it, and every page inherits whatever caching policy that other
    worker happened to have. Every page registers this file. */
-const CACHE = "ls-shell-v9-20261218";
+const CACHE = "ls-shell-v10-20261218";
 const SHELL = [
   "./",
   "./index.html",
@@ -57,6 +57,8 @@ self.addEventListener("fetch", (event) => {
   if (url.protocol === "blob:") return;
   // Same-origin shell only
   if (url.origin !== self.location.origin) return;
+  // Let the browser handle MP4 streams and HTTP Range requests natively (seeking in Safari/Chrome)
+  if (url.pathname.endsWith(".mp4") || req.headers.has("range")) return;
 
   if (isHtml(req, url)) {
     // Network-first: fresh mint logic whenever online; cache only as offline fallback.

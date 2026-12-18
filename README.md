@@ -6,6 +6,10 @@
 
 ## Read the scrolls today
 
+[Watch the 76-second demo](https://beacnlabs.github.io/ledger-scrolls/#demo) or
+[read the transcript](https://beacnlabs.github.io/ledger-scrolls/media.html#demo).
+The tour covers reading, verification, publishing costs, and Ledger Book.
+
 The [website](https://beacnlabs.github.io/ledger-scrolls/) reads from Cardano through the default Koios CORS
 mirror (`koios.beacn.workers.dev`). You can also read any scroll directly from a terminal through the free
 public Koios API: no key, no account, nothing of BEACN's.
