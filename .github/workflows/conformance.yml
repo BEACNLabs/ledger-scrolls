@@ -29,6 +29,7 @@ jobs:
       - run: bash -n scripts/*.sh tools/lschain/*.sh examples/architects-scroll/*.sh
       - run: node scripts/check_cost_model_sync.mjs
       - run: node scripts/check_inline_js.mjs
+      - run: python3 scripts/build.py --check
       - run: python3 scripts/sync_nav.py --check
       - run: node scripts/check_frozen_files.mjs
       - run: node scripts/check_mirror_lists.mjs

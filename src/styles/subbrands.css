@@ -1,0 +1,238 @@
+/* Sub-brands: BEACN Leaks (crimson), Vault Tool (gold), Ledger Chess (dark arcade cabinet). */
+
+/* ── BEACN Leaks ── */
+body[data-page="leaks"] {
+  --accent: var(--press);
+  --accent-ink: var(--press-ink);
+  --accent-soft: var(--press-soft);
+}
+body[data-page="leaks"] .wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 24px 20px 40px; }
+body[data-page="leaks"] main > header { text-align: center; padding: 20px 0 12px; }
+body[data-page="leaks"] .kicker { font: 600 11px/1.2 var(--mono); letter-spacing: 0.24em; color: var(--muted); }
+body[data-page="leaks"] h1 { font: 400 clamp(34px, 5vw, 48px)/1.08 var(--serif); letter-spacing: 0.02em; color: var(--ink); margin: 8px 0 4px; }
+body[data-page="leaks"] h1 .r, body[data-page="leaks"] .lede .r { color: var(--press-ink); }
+body[data-page="leaks"] .tag {
+  display: inline-block;
+  border: 1.5px solid var(--press);
+  color: var(--press-ink);
+  padding: 4px 12px;
+  margin-top: 8px;
+  border-radius: 4px;
+  font: 600 11px/1.2 var(--mono);
+  letter-spacing: 0.18em;
+}
+body[data-page="leaks"] .lede { max-width: 66ch; margin: 18px auto 6px; color: var(--ink-2); font-size: 15px; }
+body[data-page="leaks"] .panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 16px 0;
+  box-shadow: var(--sh-sm);
+}
+body[data-page="leaks"] .panel h2 { font: 600 12px/1.3 var(--mono); letter-spacing: 0.14em; color: var(--muted); margin-bottom: 12px; }
+body[data-page="leaks"] .chanrow { display: flex; gap: 8px; flex-wrap: wrap; align-items: stretch; }
+body[data-page="leaks"] select,
+body[data-page="leaks"] input[type="text"] { flex: 1; min-width: 200px; font: 13.5px/1.3 var(--mono); }
+body[data-page="leaks"] main button {
+  background: var(--press);
+  border: 1px solid var(--press);
+  color: #ffffff;
+  font: 600 12.5px/1 var(--mono);
+  letter-spacing: 0.08em;
+  padding: 11px 18px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+body[data-page="leaks"] main button:hover { filter: brightness(1.06); }
+body[data-page="leaks"] main button:disabled { opacity: 0.5; cursor: wait; }
+body[data-page="leaks"] main button.ghost { background: var(--surface); border-color: var(--line-2); color: var(--ink); font-weight: 500; }
+body[data-page="leaks"] .hint { color: var(--muted); font-size: 12.5px; margin-top: 10px; }
+body[data-page="leaks"] .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 14px 0 4px; }
+body[data-page="leaks"] .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px; text-align: center; font-size: 12px; color: var(--muted); }
+body[data-page="leaks"] .step b { display: block; font: 600 11.5px/1.3 var(--mono); color: var(--ink); margin-bottom: 3px; }
+body[data-page="leaks"] .step.on { border-color: var(--warn); }
+body[data-page="leaks"] .step.on b { color: var(--warn-ink); }
+body[data-page="leaks"] .step.done { border-color: var(--ok); }
+body[data-page="leaks"] .step.done b { color: var(--ok-ink); }
+body[data-page="leaks"] .step.fail { border-color: var(--bad); }
+body[data-page="leaks"] .step.fail b { color: var(--bad-ink); }
+body[data-page="leaks"] #issues { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+body[data-page="leaks"] .issue { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px; cursor: pointer; transition: border-color var(--tr); }
+body[data-page="leaks"] .issue:hover { border-color: var(--press); }
+body[data-page="leaks"] .issue .no { color: var(--press-ink); font: 600 11px/1 var(--mono); letter-spacing: 0.14em; }
+body[data-page="leaks"] .issue .nm { color: var(--ink); font: 600 16px/1.25 var(--serif); margin: 5px 0; }
+body[data-page="leaks"] .issue .mt { color: var(--muted); font: 11.5px/1.4 var(--mono); word-break: break-all; }
+body[data-page="leaks"] #log { background: var(--code-bg); border: 1px solid var(--code-line); border-radius: var(--radius-sm); padding: 12px 14px; font: 12px/1.6 var(--mono); max-height: 280px; overflow-y: auto; }
+body[data-page="leaks"] #log div { padding: 2px 0; border-bottom: 1px dotted var(--line); white-space: pre-wrap; word-break: break-all; }
+body[data-page="leaks"] #log .q { color: var(--warn-ink); }
+body[data-page="leaks"] #log .ok { color: var(--ok-ink); }
+body[data-page="leaks"] #log .er { color: var(--bad-ink); }
+body[data-page="leaks"] #log .h { color: var(--muted); }
+body[data-page="leaks"] .verd { display: none; align-items: center; gap: 12px; margin: 14px 0; padding: 12px 16px; border-radius: var(--radius-sm); }
+body[data-page="leaks"] .verd.ok { display: flex; background: var(--ok-soft); border: 1px solid color-mix(in srgb, var(--ok) 40%, transparent); }
+body[data-page="leaks"] .verd.bad { display: flex; background: var(--bad-soft); border: 1px solid color-mix(in srgb, var(--bad) 40%, transparent); }
+body[data-page="leaks"] .verd .big { font: 700 17px/1.2 var(--mono); }
+body[data-page="leaks"] .verd.ok .big { color: var(--ok-ink); }
+body[data-page="leaks"] .verd.bad .big { color: var(--bad-ink); }
+body[data-page="leaks"] .verd .sub { font: 12px/1.4 var(--mono); color: var(--ink-2); word-break: break-all; margin-top: 2px; }
+body[data-page="leaks"] .bar { display: none; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0 8px; }
+body[data-page="leaks"] .bar .ttl { color: var(--ink); font: 600 16px/1.25 var(--serif); }
+body[data-page="leaks"] #stage { display: none; background: #f2efe6; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line-2); box-shadow: var(--sh); }
+body[data-page="leaks"] #stage iframe { width: 100%; height: 78vh; border: 0; display: block; background: #f2efe6; color-scheme: light; }
+body[data-page="leaks"] #stage img, body[data-page="leaks"] #stage video { max-width: 100%; display: block; margin: 0 auto; }
+body[data-page="leaks"] #stage pre { color: #1a1a1a; background: #f2efe6; border: 0; padding: 24px; white-space: pre-wrap; font-size: 14px; }
+
+/* ── Vault Tool ── */
+body[data-page="vault"] {
+  --accent: var(--gold);
+  --accent-ink: var(--gold-ink);
+  --accent-soft: var(--gold-soft);
+}
+body[data-page="vault"] .wrap { width: 100%; max-width: 740px; margin: 0 auto; padding: 32px 20px 40px; }
+body[data-page="vault"] h1 { font: 400 clamp(30px, 4.5vw, 42px)/1.1 var(--serif); letter-spacing: -0.02em; color: var(--ink); }
+body[data-page="vault"] .sub { color: var(--ink-2); margin: 8px 0 18px; font-size: 15px; }
+body[data-page="vault"] .tabs { display: flex; gap: 4px; padding: 4px; background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius-sm); margin-bottom: 16px; }
+body[data-page="vault"] .tab { flex: 1; padding: 10px 12px; border-radius: 6px; border: 0; background: transparent; color: var(--muted); font: 600 14px/1 var(--sans); cursor: pointer; }
+body[data-page="vault"] .tab.on { background: var(--surface); color: var(--ink); box-shadow: var(--sh-sm); }
+body[data-page="vault"] .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin-bottom: 14px; box-shadow: var(--sh-sm); }
+body[data-page="vault"] label { display: block; font: 600 13px/1.4 var(--sans); color: var(--ink-2); margin: 14px 0 5px; }
+body[data-page="vault"] label:first-child { margin-top: 0; }
+body[data-page="vault"] textarea, body[data-page="vault"] input { width: 100%; font: 13.5px/1.5 var(--mono); }
+body[data-page="vault"] textarea { min-height: 88px; resize: vertical; }
+body[data-page="vault"] .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gold);
+  cursor: pointer;
+  font: 600 14px/1 var(--sans);
+  color: #161006;
+  background: var(--gold);
+}
+:root[data-theme="light"] body[data-page="vault"] .btn { color: #fcf9f2; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) body[data-page="vault"] .btn { color: #fcf9f2; }
+}
+body[data-page="vault"] .btn:hover { filter: brightness(1.06); }
+body[data-page="vault"] .out { margin-top: 16px; background: var(--code-bg); border: 1px solid var(--code-line); border-radius: var(--radius-sm); padding: 13px; font: 12.5px/1.55 var(--mono); color: var(--code-ink); word-break: break-all; white-space: pre-wrap; display: none; }
+body[data-page="vault"] .out.show { display: block; }
+body[data-page="vault"] .words { color: var(--gold-ink); font-size: 15px; line-height: 1.9; margin-top: 6px; }
+body[data-page="vault"] .note { margin: 14px 0; padding: 12px 15px; border-radius: var(--radius-sm); font-size: 13.5px; }
+body[data-page="vault"] .note.warn { background: var(--warn-soft); border: 1px solid color-mix(in srgb, var(--warn) 38%, transparent); color: var(--warn-ink); }
+body[data-page="vault"] .note.bad { background: var(--bad-soft); border: 1px solid color-mix(in srgb, var(--bad) 38%, transparent); color: var(--bad-ink); }
+body[data-page="vault"] .note.ok { background: var(--ok-soft); border: 1px solid color-mix(in srgb, var(--ok) 38%, transparent); color: var(--ok-ink); }
+body[data-page="vault"] .strength { font-size: 12.5px; margin-top: 5px; }
+body[data-page="vault"] .hide { display: none; }
+body[data-page="vault"] .copy { display: inline-block; margin-left: 8px; font: 600 11.5px/1 var(--sans); border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); border-radius: 6px; padding: 5px 10px; cursor: pointer; text-decoration: none; }
+
+/* ── Ledger Chess ── */
+body[data-page="chess"] .wrap { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+body[data-page="chess"] header.site { display: none; }
+body[data-page="chess"] .hero { padding: 36px 0 20px; text-align: center; }
+body[data-page="chess"] .hero .kicker { font: 600 11px/1.2 var(--mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+body[data-page="chess"] .hero h1 { font: 400 clamp(32px, 5vw, 48px)/1.08 var(--serif); margin: 8px 0 10px; color: var(--ink); }
+body[data-page="chess"] .hero p.sub { max-width: 60ch; margin: 0 auto; color: var(--ink-2); font-size: 16px; }
+body[data-page="chess"] .hero .badges { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 16px 0 6px; }
+body[data-page="chess"] .badge { font: 12px/1.2 var(--mono); background: var(--surface); border: 1px solid var(--line-2); border-radius: var(--pill); padding: 5px 12px; color: var(--ink-2); }
+body[data-page="chess"] .badge b { color: var(--ok); }
+body[data-page="chess"] .cta { display: inline-block; margin-top: 14px; background: var(--cta-bg); color: var(--cta-ink); text-decoration: none; font: 600 14px/1 var(--sans); padding: 12px 24px; border-radius: var(--radius-sm); }
+body[data-page="chess"] .cta:hover { background: var(--cta-hover); color: var(--cta-ink); }
+
+.cabinet { margin: 22px auto 10px; max-width: 1040px; width: 100%; padding: 0 20px; }
+#gamewrap { background: #0c0f16; border: 1px solid var(--line-2); border-radius: var(--radius); box-shadow: var(--sh-lg); overflow: hidden; position: relative; aspect-ratio: 16 / 11; min-height: 420px; }
+#gameframe { width: 100%; height: 100%; border: 0; display: none; }
+#trust { display: none; position: absolute; inset: 0; padding: 24px; font: 12.5px/1.7 var(--mono); color: #a7b4cc; background: #0c0f16; overflow: auto; }
+#trust.showlog { display: block; z-index: 3; }
+#trust .ok { color: #5ad196; }
+#trust .bad { color: #ff8f93; }
+#trust .h { color: #eef2f8; }
+body[data-page="chess"] .trustline { font: 12px/1.4 var(--mono); color: var(--muted); text-align: center; margin-top: 10px; word-break: break-all; }
+
+body[data-page="chess"] section { padding: 36px 0; }
+body[data-page="chess"] section h2 { font: 400 26px/1.2 var(--serif); margin-bottom: 14px; color: var(--ink); }
+body[data-page="chess"] .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px; }
+body[data-page="chess"] .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+body[data-page="chess"] .card h3 { font: 600 16px/1.25 var(--serif); margin-bottom: 6px; }
+body[data-page="chess"] .card p { font-size: 14px; color: var(--ink-2); }
+body[data-page="chess"] .card .n { font: 20px/1.2 var(--serif); color: var(--accent-ink); margin-bottom: 4px; }
+
+#lb .card { overflow-x: auto; }
+body[data-page="chess"] table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+body[data-page="chess"] th, body[data-page="chess"] td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+body[data-page="chess"] th { color: var(--muted); font: 600 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.v-ok { color: var(--ok-ink); font-weight: 600; }
+.v-bad { color: var(--bad-ink); }
+.v-un { color: var(--muted); }
+body[data-page="chess"] button.small { background: var(--surface); border: 1px solid var(--line-2); border-radius: var(--radius-sm); padding: 6px 14px; font: 500 13px/1 var(--sans); cursor: pointer; color: var(--ink); }
+body[data-page="chess"] button.small:hover { border-color: var(--accent); }
+#lbstatus { color: var(--muted); font-size: 13px; margin: 8px 0; }
+body[data-page="chess"] .share { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+body[data-page="chess"] .share a,
+body[data-page="chess"] .share button { background: var(--cta-bg); color: var(--cta-ink); border: 0; text-decoration: none; font: 600 13.5px/1 var(--sans); padding: 10px 18px; border-radius: var(--radius-sm); cursor: pointer; }
+body[data-page="chess"] .share a:hover, body[data-page="chess"] .share button:hover { background: var(--cta-hover); }
+body[data-page="chess"] .ls-receipts { border-top: 1px solid var(--line); padding: 22px 0 0; margin-top: 20px; font-size: 12.5px; color: var(--muted); }
+body[data-page="chess"] .ls-receipts .mono { font-size: 11.5px; word-break: break-all; margin-top: 4px; }
+
+#loadui { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; background: #0c0f16; color: #a7b4cc; z-index: 2; }
+#loadui .ring { width: 46px; height: 46px; border-radius: 50%; border: 3px solid #242b3a; border-top-color: #e5a94c; animation: lsSpin 0.9s linear infinite; margin-bottom: 14px; }
+@keyframes lsSpin { to { transform: rotate(360deg); } }
+#loadui h2 { font: 600 17px var(--sans); color: #f0eee9; margin-bottom: 6px; }
+#loadui #loadstage { font: 13.5px var(--sans); color: #a7b4cc; min-height: 1.4em; }
+#loadui #loadpct { font: 12px var(--mono); color: #7e8aa3; margin-top: 4px; }
+#loadui.done { display: none; }
+#loadui.err .ring { animation: none; border-color: #f06a6f; border-top-color: #f06a6f; }
+
+#playbar {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px;
+  background: rgba(12, 15, 22, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #242b3a;
+  color: #f0eee9;
+}
+#playbar .ptitle { font: 600 14px var(--sans); }
+#playbar .pstatus { font: 11.5px var(--mono); color: #a7b4cc; }
+#playbar button { min-height: 36px; padding: 6px 12px; border-radius: var(--pill); border: 1px solid #353f54; background: #171c28; color: #f0eee9; font: 600 13px var(--sans); cursor: pointer; }
+#playbar button.exit { border-color: #e5a94c; color: #f4c87b; }
+
+body[data-page="chess"].playmode { overflow: hidden; background: #0c0f16; }
+body[data-page="chess"].playmode .ls-nav,
+body[data-page="chess"].playmode .ls-foot,
+body[data-page="chess"].playmode .hero,
+body[data-page="chess"].playmode .trustline,
+body[data-page="chess"].playmode #mobilenote,
+body[data-page="chess"].playmode section,
+body[data-page="chess"].playmode .ls-receipts { display: none !important; }
+body[data-page="chess"].playmode .cabinet { margin: 0; padding: 0; max-width: none; }
+body[data-page="chess"].playmode #gamewrap { border-radius: 0; border: 0; aspect-ratio: auto; height: 100dvh; min-height: 100dvh; padding-top: calc(48px + env(safe-area-inset-top, 0px)); }
+body[data-page="chess"].playmode #playbar { display: flex; }
+
+@media (max-width: 720px) {
+  body[data-page="chess"] .hero .badges { display: none; }
+  .cabinet { padding: 0; }
+  #gamewrap { border-radius: 0; border-left: 0; border-right: 0; aspect-ratio: auto; height: calc(100dvh - 110px); min-height: 400px; }
+  body[data-page="chess"] .trustline { display: none; }
+  body[data-page="chess"].mobile-ready .hero,
+  body[data-page="chess"].mobile-ready .ls-nav,
+  body[data-page="chess"].mobile-ready section,
+  body[data-page="chess"].mobile-ready .ls-receipts,
+  body[data-page="chess"].mobile-ready .ls-foot { display: none; }
+  body[data-page="chess"].mobile-ready #gamewrap { height: 100dvh; min-height: 100dvh; padding-top: calc(48px + env(safe-area-inset-top, 0px)); }
+  body[data-page="chess"].mobile-ready #playbar { display: flex; }
+  body[data-page="chess"].mobile-ready.show-more section,
+  body[data-page="chess"].mobile-ready.show-more .ls-receipts,
+  body[data-page="chess"].mobile-ready.show-more .ls-foot { display: block; }
+  body[data-page="chess"].mobile-ready.show-more .hero { display: block; padding-top: 64px; }
+}
